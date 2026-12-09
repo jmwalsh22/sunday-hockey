@@ -1,0 +1,17 @@
+{
+  "name": "Sunday Hockey",
+  "short_name": "Sunday Hockey",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#102c49",
+  "theme_color": "#102c49",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
