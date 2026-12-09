@@ -1,0 +1,2053 @@
+{
+  "season": "2026/27",
+  "split": "2026-12-06",
+  "teams": {
+    "Kings": "A",
+    "St. Pats": "A",
+    "Drunken Ducks": "A",
+    "Bearcats": "A",
+    "Tin Cans": "A",
+    "Danglin' Ducks": "A",
+    "Shockers": "B",
+    "Chiefs": "B",
+    "Superlube": "B",
+    "Ice Buckets": "B",
+    "Spartans": "B",
+    "Greasy Kings": "B",
+    "Wooden Skates": "C",
+    "Dad Bods": "C",
+    "Jets": "C",
+    "Rockets": "C",
+    "Zambroskies": "C",
+    "Island Lake Sharks": "C"
+  },
+  "games": [
+    {
+      "date": "2026-09-20",
+      "time": "1:30 PM",
+      "home": "Jets",
+      "away": "Island Lake Sharks",
+      "hs": 7,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-20",
+      "time": "2:30 PM",
+      "home": "Rockets",
+      "away": "Greasy Kings",
+      "hs": 4,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-20",
+      "time": "3:30 PM",
+      "home": "Wooden Skates",
+      "away": "Tin Cans",
+      "hs": 1,
+      "as": 8,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-20",
+      "time": "4:30 PM",
+      "home": "Shockers",
+      "away": "Drunken Ducks",
+      "hs": 3,
+      "as": 0,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-20",
+      "time": "5:30 PM",
+      "home": "Bearcats",
+      "away": "Ice Buckets",
+      "hs": 1,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-20",
+      "time": "7:00 PM",
+      "home": "Kings",
+      "away": "Superlube",
+      "hs": 11,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-20",
+      "time": "8:00 PM",
+      "home": "Chiefs",
+      "away": "Danglin' Ducks",
+      "hs": 8,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-20",
+      "time": "9:00 PM",
+      "home": "St. Pats",
+      "away": "Zambroskies",
+      "hs": 7,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-20",
+      "time": "10:00 PM",
+      "home": "Spartans",
+      "away": "Dad Bods",
+      "hs": 0,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-27",
+      "time": "1:30 PM",
+      "home": "Spartans",
+      "away": "Tin Cans",
+      "hs": 2,
+      "as": 6,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-27",
+      "time": "2:30 PM",
+      "home": "Zambroskies",
+      "away": "Jets",
+      "hs": 1,
+      "as": 9,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-27",
+      "time": "3:30 PM",
+      "home": "Chiefs",
+      "away": "Drunken Ducks",
+      "hs": 3,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-27",
+      "time": "4:30 PM",
+      "home": "Ice Buckets",
+      "away": "Wooden Skates",
+      "hs": 0,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-27",
+      "time": "5:30 PM",
+      "home": "Shockers",
+      "away": "Superlube",
+      "hs": 1,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-27",
+      "time": "7:00 PM",
+      "home": "Bearcats",
+      "away": "Greasy Kings",
+      "hs": 6,
+      "as": 0,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-27",
+      "time": "8:00 PM",
+      "home": "Kings",
+      "away": "Rockets",
+      "hs": 8,
+      "as": 0,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-27",
+      "time": "9:00 PM",
+      "home": "Island Lake Sharks",
+      "away": "Dad Bods",
+      "hs": 1,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-09-27",
+      "time": "10:00 PM",
+      "home": "St. Pats",
+      "away": "Danglin' Ducks",
+      "hs": 5,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-04",
+      "time": "1:30 PM",
+      "home": "Zambroskies",
+      "away": "Danglin' Ducks",
+      "hs": 1,
+      "as": 7,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-04",
+      "time": "2:30 PM",
+      "home": "Tin Cans",
+      "away": "Island Lake Sharks",
+      "hs": 11,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-04",
+      "time": "3:30 PM",
+      "home": "Dad Bods",
+      "away": "Jets",
+      "hs": 1,
+      "as": 0,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-04",
+      "time": "4:30 PM",
+      "home": "Bearcats",
+      "away": "Kings",
+      "hs": 2,
+      "as": 7,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-04",
+      "time": "5:30 PM",
+      "home": "Spartans",
+      "away": "Ice Buckets",
+      "hs": 1,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-04",
+      "time": "7:00 PM",
+      "home": "Rockets",
+      "away": "Shockers",
+      "hs": 4,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-04",
+      "time": "8:00 PM",
+      "home": "St. Pats",
+      "away": "Drunken Ducks",
+      "hs": 7,
+      "as": 6,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-04",
+      "time": "9:00 PM",
+      "home": "Chiefs",
+      "away": "Superlube",
+      "hs": 2,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-04",
+      "time": "10:00 PM",
+      "home": "Wooden Skates",
+      "away": "Greasy Kings",
+      "hs": 3,
+      "as": 5,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-18",
+      "time": "1:30 PM",
+      "home": "Greasy Kings",
+      "away": "Spartans",
+      "hs": 2,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-18",
+      "time": "2:30 PM",
+      "home": "St. Pats",
+      "away": "Superlube",
+      "hs": 3,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-18",
+      "time": "3:30 PM",
+      "home": "Drunken Ducks",
+      "away": "Zambroskies",
+      "hs": 11,
+      "as": 0,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-18",
+      "time": "4:30 PM",
+      "home": "Chiefs",
+      "away": "Rockets",
+      "hs": 7,
+      "as": 5,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-18",
+      "time": "5:30 PM",
+      "home": "Dad Bods",
+      "away": "Tin Cans",
+      "hs": 0,
+      "as": 5,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-18",
+      "time": "7:00 PM",
+      "home": "Jets",
+      "away": "Danglin' Ducks",
+      "hs": 4,
+      "as": 7,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-18",
+      "time": "8:00 PM",
+      "home": "Island Lake Sharks",
+      "away": "Ice Buckets",
+      "hs": 2,
+      "as": 8,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-18",
+      "time": "9:00 PM",
+      "home": "Kings",
+      "away": "Wooden Skates",
+      "hs": 7,
+      "as": 0,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-18",
+      "time": "10:00 PM",
+      "home": "Shockers",
+      "away": "Bearcats",
+      "hs": 3,
+      "as": 5,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-25",
+      "time": "1:30 PM",
+      "home": "Drunken Ducks",
+      "away": "Danglin' Ducks",
+      "hs": 7,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-25",
+      "time": "2:30 PM",
+      "home": "Dad Bods",
+      "away": "Ice Buckets",
+      "hs": 1,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-25",
+      "time": "3:30 PM",
+      "home": "Island Lake Sharks",
+      "away": "Greasy Kings",
+      "hs": 0,
+      "as": 10,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-25",
+      "time": "4:30 PM",
+      "home": "Superlube",
+      "away": "Zambroskies",
+      "hs": 6,
+      "as": 0,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-25",
+      "time": "5:30 PM",
+      "home": "Rockets",
+      "away": "St. Pats",
+      "hs": 0,
+      "as": 9,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-25",
+      "time": "7:00 PM",
+      "home": "Spartans",
+      "away": "Kings",
+      "hs": 0,
+      "as": 7,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-25",
+      "time": "8:00 PM",
+      "home": "Wooden Skates",
+      "away": "Shockers",
+      "hs": 8,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-25",
+      "time": "9:00 PM",
+      "home": "Bearcats",
+      "away": "Chiefs",
+      "hs": 4,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-10-25",
+      "time": "10:00 PM",
+      "home": "Jets",
+      "away": "Tin Cans",
+      "hs": 2,
+      "as": 7,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-01",
+      "time": "1:30 PM",
+      "home": "Bearcats",
+      "away": "St. Pats",
+      "hs": 6,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-01",
+      "time": "2:30 PM",
+      "home": "Danglin' Ducks",
+      "away": "Superlube",
+      "hs": 5,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-01",
+      "time": "3:30 PM",
+      "home": "Wooden Skates",
+      "away": "Chiefs",
+      "hs": 6,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-01",
+      "time": "4:30 PM",
+      "home": "Greasy Kings",
+      "away": "Dad Bods",
+      "hs": 4,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-01",
+      "time": "5:30 PM",
+      "home": "Island Lake Sharks",
+      "away": "Kings",
+      "hs": 0,
+      "as": 8,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-01",
+      "time": "7:00 PM",
+      "home": "Tin Cans",
+      "away": "Ice Buckets",
+      "hs": 8,
+      "as": 0,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-01",
+      "time": "8:00 PM",
+      "home": "Jets",
+      "away": "Drunken Ducks",
+      "hs": 0,
+      "as": 5,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-01",
+      "time": "9:00 PM",
+      "home": "Spartans",
+      "away": "Shockers",
+      "hs": 3,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-01",
+      "time": "10:00 PM",
+      "home": "Rockets",
+      "away": "Zambroskies",
+      "hs": 2,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-08",
+      "time": "1:30 PM",
+      "home": "Jets",
+      "away": "Ice Buckets",
+      "hs": 5,
+      "as": 6,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-08",
+      "time": "2:30 PM",
+      "home": "Chiefs",
+      "away": "Spartans",
+      "hs": 1,
+      "as": 5,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-08",
+      "time": "3:30 PM",
+      "home": "Danglin' Ducks",
+      "away": "Rockets",
+      "hs": 7,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-08",
+      "time": "4:30 PM",
+      "home": "Shockers",
+      "away": "Island Lake Sharks",
+      "hs": 4,
+      "as": 0,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-08",
+      "time": "5:30 PM",
+      "home": "Zambroskies",
+      "away": "Bearcats",
+      "hs": 0,
+      "as": 5,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-08",
+      "time": "7:00 PM",
+      "home": "Dad Bods",
+      "away": "Kings",
+      "hs": 2,
+      "as": 6,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-08",
+      "time": "8:00 PM",
+      "home": "Tin Cans",
+      "away": "Greasy Kings",
+      "hs": 3,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-08",
+      "time": "9:00 PM",
+      "home": "St. Pats",
+      "away": "Wooden Skates",
+      "hs": 7,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-08",
+      "time": "10:00 PM",
+      "home": "Drunken Ducks",
+      "away": "Superlube",
+      "hs": 4,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "1:30 PM",
+      "home": "Kings",
+      "away": "Tin Cans",
+      "hs": 5,
+      "as": 5,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "2:30 PM",
+      "home": "Drunken Ducks",
+      "away": "Rockets",
+      "hs": 7,
+      "as": 0,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "3:30 PM",
+      "home": "Ice Buckets",
+      "away": "Greasy Kings",
+      "hs": 4,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "4:30 PM",
+      "home": "Superlube",
+      "away": "Jets",
+      "hs": 5,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "5:30 PM",
+      "home": "Spartans",
+      "away": "St. Pats",
+      "hs": 2,
+      "as": 6,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "7:00 PM",
+      "home": "Wooden Skates",
+      "away": "Zambroskies",
+      "hs": 5,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "8:00 PM",
+      "home": "Danglin' Ducks",
+      "away": "Bearcats",
+      "hs": 0,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "9:00 PM",
+      "home": "Shockers",
+      "away": "Dad Bods",
+      "hs": 6,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "10:00 PM",
+      "home": "Island Lake Sharks",
+      "away": "Chiefs",
+      "hs": 1,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-22",
+      "time": "1:30 PM",
+      "home": "Island Lake Sharks",
+      "away": "St. Pats",
+      "hs": 2,
+      "as": 15,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-22",
+      "time": "2:30 PM",
+      "home": "Danglin' Ducks",
+      "away": "Wooden Skates",
+      "hs": 2,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-22",
+      "time": "3:30 PM",
+      "home": "Bearcats",
+      "away": "Drunken Ducks",
+      "hs": 1,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-22",
+      "time": "4:30 PM",
+      "home": "Tin Cans",
+      "away": "Shockers",
+      "hs": 1,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-22",
+      "time": "5:30 PM",
+      "home": "Dad Bods",
+      "away": "Chiefs",
+      "hs": 6,
+      "as": 5,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-22",
+      "time": "7:00 PM",
+      "home": "Superlube",
+      "away": "Rockets",
+      "hs": 2,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-22",
+      "time": "8:00 PM",
+      "home": "Zambroskies",
+      "away": "Spartans",
+      "hs": 1,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-22",
+      "time": "9:00 PM",
+      "home": "Greasy Kings",
+      "away": "Jets",
+      "hs": 5,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-22",
+      "time": "10:00 PM",
+      "home": "Ice Buckets",
+      "away": "Kings",
+      "hs": 1,
+      "as": 5,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "1:30 PM",
+      "home": "Greasy Kings",
+      "away": "Kings",
+      "hs": 0,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "2:30 PM",
+      "home": "Jets",
+      "away": "Rockets",
+      "hs": 5,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "3:30 PM",
+      "home": "Ice Buckets",
+      "away": "Shockers",
+      "hs": 3,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "4:30 PM",
+      "home": "Superlube",
+      "away": "Bearcats",
+      "hs": 1,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "5:30 PM",
+      "home": "Danglin' Ducks",
+      "away": "Spartans",
+      "hs": 4,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "7:00 PM",
+      "home": "Wooden Skates",
+      "away": "Drunken Ducks",
+      "hs": 0,
+      "as": 6,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "8:00 PM",
+      "home": "Tin Cans",
+      "away": "Chiefs",
+      "hs": 1,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "9:00 PM",
+      "home": "Zambroskies",
+      "away": "Island Lake Sharks",
+      "hs": 8,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "10:00 PM",
+      "home": "Dad Bods",
+      "away": "St. Pats",
+      "hs": 3,
+      "as": 7,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "1:30 PM",
+      "home": "Chiefs",
+      "away": "Greasy Kings",
+      "hs": 3,
+      "as": 5,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "2:30 PM",
+      "home": "Drunken Ducks",
+      "away": "Danglin' Ducks",
+      "hs": 5,
+      "as": 2,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "3:30 PM",
+      "home": "Jets",
+      "away": "Island Lake Sharks",
+      "hs": 6,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "4:30 PM",
+      "home": "Superlube",
+      "away": "Ice Buckets",
+      "hs": 1,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "5:30 PM",
+      "home": "St. Pats",
+      "away": "Bearcats",
+      "hs": 4,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "7:00 PM",
+      "home": "Dad Bods",
+      "away": "Rockets",
+      "hs": 0,
+      "as": 4,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "8:00 PM",
+      "home": "Spartans",
+      "away": "Shockers",
+      "hs": 4,
+      "as": 1,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "9:00 PM",
+      "home": "Tin Cans",
+      "away": "Kings",
+      "hs": 2,
+      "as": 7,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "10:00 PM",
+      "home": "Zambroskies",
+      "away": "Wooden Skates",
+      "hs": 1,
+      "as": 3,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "1:30 PM",
+      "home": "Wooden Skates",
+      "away": "Rockets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "2:30 PM",
+      "home": "Shockers",
+      "away": "Ice Buckets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "3:30 PM",
+      "home": "Kings",
+      "away": "Bearcats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "4:30 PM",
+      "home": "Zambroskies",
+      "away": "Jets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "5:30 PM",
+      "home": "Spartans",
+      "away": "Chiefs",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "7:00 PM",
+      "home": "Tin Cans",
+      "away": "Drunken Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "8:00 PM",
+      "home": "Island Lake Sharks",
+      "away": "Dad Bods",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "9:00 PM",
+      "home": "Greasy Kings",
+      "away": "Superlube",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "10:00 PM",
+      "home": "Danglin' Ducks",
+      "away": "St. Pats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "1:30 PM",
+      "home": "Tin Cans",
+      "away": "St. Pats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "2:30 PM",
+      "home": "Zambroskies",
+      "away": "Dad Bods",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "3:30 PM",
+      "home": "Spartans",
+      "away": "Superlube",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "4:30 PM",
+      "home": "Bearcats",
+      "away": "Danglin' Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "5:30 PM",
+      "home": "Rockets",
+      "away": "Island Lake Sharks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "7:00 PM",
+      "home": "Ice Buckets",
+      "away": "Greasy Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "8:00 PM",
+      "home": "Kings",
+      "away": "Drunken Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "9:00 PM",
+      "home": "Wooden Skates",
+      "away": "Jets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "10:00 PM",
+      "home": "Shockers",
+      "away": "Chiefs",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "1:30 PM",
+      "home": "Greasy Kings",
+      "away": "Shockers",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "2:30 PM",
+      "home": "Danglin' Ducks",
+      "away": "Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "3:30 PM",
+      "home": "Island Lake Sharks",
+      "away": "Wooden Skates",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "4:30 PM",
+      "home": "Chiefs",
+      "away": "Superlube",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "5:30 PM",
+      "home": "Drunken Ducks",
+      "away": "St. Pats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "7:00 PM",
+      "home": "Jets",
+      "away": "Dad Bods",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "8:00 PM",
+      "home": "Ice Buckets",
+      "away": "Spartans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "9:00 PM",
+      "home": "Bearcats",
+      "away": "Tin Cans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "10:00 PM",
+      "home": "Rockets",
+      "away": "Zambroskies",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "1:30 PM",
+      "home": "Rockets",
+      "away": "Jets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "2:30 PM",
+      "home": "Ice Buckets",
+      "away": "Chiefs",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "3:30 PM",
+      "home": "St. Pats",
+      "away": "Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "4:30 PM",
+      "home": "Island Lake Sharks",
+      "away": "Zambroskies",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "5:30 PM",
+      "home": "Greasy Kings",
+      "away": "Spartans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "7:00 PM",
+      "home": "Danglin' Ducks",
+      "away": "Tin Cans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "8:00 PM",
+      "home": "Dad Bods",
+      "away": "Wooden Skates",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "9:00 PM",
+      "home": "Superlube",
+      "away": "Shockers",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "10:00 PM",
+      "home": "Bearcats",
+      "away": "Drunken Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "1:30 PM",
+      "home": "Danglin' Ducks",
+      "away": "Drunken Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "2:30 PM",
+      "home": "Island Lake Sharks",
+      "away": "Jets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "3:30 PM",
+      "home": "Shockers",
+      "away": "Spartans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "4:30 PM",
+      "home": "Bearcats",
+      "away": "St. Pats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "5:30 PM",
+      "home": "Rockets",
+      "away": "Dad Bods",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "7:00 PM",
+      "home": "Ice Buckets",
+      "away": "Superlube",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "8:00 PM",
+      "home": "Kings",
+      "away": "Tin Cans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "9:00 PM",
+      "home": "Wooden Skates",
+      "away": "Zambroskies",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "10:00 PM",
+      "home": "Greasy Kings",
+      "away": "Chiefs",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "1:30 PM",
+      "home": "Ice Buckets",
+      "away": "Shockers",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "2:30 PM",
+      "home": "Bearcats",
+      "away": "Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "3:30 PM",
+      "home": "Rockets",
+      "away": "Wooden Skates",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "4:30 PM",
+      "home": "Chiefs",
+      "away": "Spartans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "5:30 PM",
+      "home": "Drunken Ducks",
+      "away": "Tin Cans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "7:00 PM",
+      "home": "Jets",
+      "away": "Zambroskies",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "8:00 PM",
+      "home": "Superlube",
+      "away": "Greasy Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "9:00 PM",
+      "home": "St. Pats",
+      "away": "Danglin' Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "10:00 PM",
+      "home": "Dad Bods",
+      "away": "Island Lake Sharks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "1:30 PM",
+      "home": "Dad Bods",
+      "away": "Zambroskies",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "2:30 PM",
+      "home": "Superlube",
+      "away": "Spartans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "3:30 PM",
+      "home": "St. Pats",
+      "away": "Tin Cans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "4:30 PM",
+      "home": "Island Lake Sharks",
+      "away": "Rockets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "5:30 PM",
+      "home": "Greasy Kings",
+      "away": "Ice Buckets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "7:00 PM",
+      "home": "Danglin' Ducks",
+      "away": "Bearcats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "8:00 PM",
+      "home": "Jets",
+      "away": "Wooden Skates",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "9:00 PM",
+      "home": "Chiefs",
+      "away": "Shockers",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "10:00 PM",
+      "home": "Drunken Ducks",
+      "away": "Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-07",
+      "time": "1:30 PM",
+      "home": "Kings",
+      "away": "Danglin' Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-07",
+      "time": "2:30 PM",
+      "home": "Wooden Skates",
+      "away": "Island Lake Sharks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-07",
+      "time": "3:30 PM",
+      "home": "Shockers",
+      "away": "Greasy Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-07",
+      "time": "4:30 PM",
+      "home": "St. Pats",
+      "away": "Drunken Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-07",
+      "time": "5:30 PM",
+      "home": "Dad Bods",
+      "away": "Jets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-07",
+      "time": "7:00 PM",
+      "home": "Superlube",
+      "away": "Chiefs",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-07",
+      "time": "8:00 PM",
+      "home": "Tin Cans",
+      "away": "Bearcats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-07",
+      "time": "9:00 PM",
+      "home": "Zambroskies",
+      "away": "Rockets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-07",
+      "time": "10:00 PM",
+      "home": "Spartans",
+      "away": "Ice Buckets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-21",
+      "time": "1:30 PM",
+      "home": "Chiefs",
+      "away": "Ice Buckets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-21",
+      "time": "2:30 PM",
+      "home": "Drunken Ducks",
+      "away": "Bearcats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-21",
+      "time": "3:30 PM",
+      "home": "Wooden Skates",
+      "away": "Dad Bods",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-21",
+      "time": "4:30 PM",
+      "home": "Spartans",
+      "away": "Greasy Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-21",
+      "time": "5:30 PM",
+      "home": "Tin Cans",
+      "away": "Danglin' Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-21",
+      "time": "7:00 PM",
+      "home": "Zambroskies",
+      "away": "Island Lake Sharks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-21",
+      "time": "8:00 PM",
+      "home": "Shockers",
+      "away": "Superlube",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-21",
+      "time": "9:00 PM",
+      "home": "Kings",
+      "away": "St. Pats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-21",
+      "time": "10:00 PM",
+      "home": "Jets",
+      "away": "Rockets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "1:30 PM",
+      "home": "Jets",
+      "away": "Island Lake Sharks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "2:30 PM",
+      "home": "Chiefs",
+      "away": "Greasy Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "3:30 PM",
+      "home": "Drunken Ducks",
+      "away": "Danglin' Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "4:30 PM",
+      "home": "Dad Bods",
+      "away": "Rockets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "5:30 PM",
+      "home": "Superlube",
+      "away": "Ice Buckets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "7:00 PM",
+      "home": "St. Pats",
+      "away": "Bearcats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "8:00 PM",
+      "home": "Zambroskies",
+      "away": "Wooden Skates",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "9:00 PM",
+      "home": "Spartans",
+      "away": "Shockers",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "10:00 PM",
+      "home": "Tin Cans",
+      "away": "Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-07",
+      "time": "1:30 PM",
+      "home": "Kings",
+      "away": "Bearcats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-07",
+      "time": "2:30 PM",
+      "home": "Wooden Skates",
+      "away": "Rockets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-07",
+      "time": "3:30 PM",
+      "home": "Shockers",
+      "away": "Ice Buckets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-07",
+      "time": "4:30 PM",
+      "home": "Tin Cans",
+      "away": "Drunken Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-07",
+      "time": "5:30 PM",
+      "home": "Zambroskies",
+      "away": "Jets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-07",
+      "time": "7:00 PM",
+      "home": "Spartans",
+      "away": "Chiefs",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-07",
+      "time": "8:00 PM",
+      "home": "Danglin' Ducks",
+      "away": "St. Pats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-07",
+      "time": "9:00 PM",
+      "home": "Island Lake Sharks",
+      "away": "Dad Bods",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-07",
+      "time": "10:00 PM",
+      "home": "Greasy Kings",
+      "away": "Superlube",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-14",
+      "time": "1:30 PM",
+      "home": "Spartans",
+      "away": "Superlube",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-14",
+      "time": "2:30 PM",
+      "home": "Tin Cans",
+      "away": "St. Pats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-14",
+      "time": "3:30 PM",
+      "home": "Zambroskies",
+      "away": "Dad Bods",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-14",
+      "time": "4:30 PM",
+      "home": "Ice Buckets",
+      "away": "Greasy Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-14",
+      "time": "5:30 PM",
+      "home": "Bearcats",
+      "away": "Danglin' Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-14",
+      "time": "7:00 PM",
+      "home": "Rockets",
+      "away": "Island Lake Sharks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-14",
+      "time": "8:00 PM",
+      "home": "Shockers",
+      "away": "Chiefs",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-14",
+      "time": "9:00 PM",
+      "home": "Kings",
+      "away": "Drunken Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-14",
+      "time": "10:00 PM",
+      "home": "Wooden Skates",
+      "away": "Jets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-21",
+      "time": "1:30 PM",
+      "home": "Island Lake Sharks",
+      "away": "Wooden Skates",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-21",
+      "time": "2:30 PM",
+      "home": "Greasy Kings",
+      "away": "Shockers",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-21",
+      "time": "3:30 PM",
+      "home": "Danglin' Ducks",
+      "away": "Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-21",
+      "time": "4:30 PM",
+      "home": "Jets",
+      "away": "Dad Bods",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-21",
+      "time": "5:30 PM",
+      "home": "Chiefs",
+      "away": "Superlube",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-21",
+      "time": "7:00 PM",
+      "home": "Drunken Ducks",
+      "away": "St. Pats",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-21",
+      "time": "8:00 PM",
+      "home": "Rockets",
+      "away": "Zambroskies",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-21",
+      "time": "9:00 PM",
+      "home": "Ice Buckets",
+      "away": "Spartans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-03-21",
+      "time": "10:00 PM",
+      "home": "Bearcats",
+      "away": "Tin Cans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "1:30 PM",
+      "home": "Bearcats",
+      "away": "Drunken Ducks",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "2:30 PM",
+      "home": "Rockets",
+      "away": "Jets",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "3:30 PM",
+      "home": "Ice Buckets",
+      "away": "Chiefs",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "4:30 PM",
+      "home": "Danglin' Ducks",
+      "away": "Tin Cans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "5:30 PM",
+      "home": "Island Lake Sharks",
+      "away": "Zambroskies",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "7:00 PM",
+      "home": "Greasy Kings",
+      "away": "Spartans",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "8:00 PM",
+      "home": "St. Pats",
+      "away": "Kings",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "9:00 PM",
+      "home": "Dad Bods",
+      "away": "Wooden Skates",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "10:00 PM",
+      "home": "Superlube",
+      "away": "Shockers",
+      "hs": null,
+      "as": null,
+      "location": "Teen Ranch Ice Corral"
+    }
+  ],
+  "source": "https://www.hometeamsonline.com/teams/default.asp?d=ALL&format=List&p=schedule&s=hockey&u=TEENRANCHHOCKEYLEAGU",
+  "updated": "2026-12-09T17:22:14.609750+00:00"
+}
