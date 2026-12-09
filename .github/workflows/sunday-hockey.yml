@@ -1,0 +1,81 @@
+name: Sunday Hockey refresh and deploy
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 23 * * 0'
+      timezone: America/Toronto
+    - cron: '0 8,18 * * 1,3'
+      timezone: America/Toronto
+    - cron: '0 8,12,16,20 * * 2'
+      timezone: America/Toronto
+    - cron: '0 8 * * 4,5,6'
+      timezone: America/Toronto
+concurrency:
+  group: sunday-hockey
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  refresh:
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.LEAGUE_DATA_APPROVED == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      deploy: ${{ steps.sync.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s scripts -v
+      - name: Validate and update snapshot
+        id: sync
+        env:
+          APPROVED: ${{ vars.LEAGUE_DATA_APPROVED }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = schedule ]; then
+            MONTH=$(TZ=America/Toronto date +%m)
+            DAY=$(TZ=America/Toronto date +%u)
+            if [[ "$MONTH" =~ ^(05|06|07|08)$ && "$DAY" != 7 ]]; then
+              echo "Offseason: skipping check"
+              exit 0
+            fi
+          fi
+          if [ "$APPROVED" != true ]; then
+            python scripts/sync.py
+            echo "Validation only: publishing requires league approval."
+            exit 0
+          fi
+          python scripts/sync.py --write
+          if ! git diff --quiet -- site/league.json || [ -n "$(git ls-files --others --exclude-standard site/league.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add site/league.json
+            git commit -m "Refresh validated league data"
+            git push
+          fi
+          echo "deploy=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/configure-pages@v5
+        if: steps.sync.outputs.deploy == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.sync.outputs.deploy == 'true'
+        with:
+          path: site
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
