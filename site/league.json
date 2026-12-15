@@ -918,8 +918,8 @@
       "time": "1:30 PM",
       "home": "Wooden Skates",
       "away": "Rockets",
-      "hs": null,
-      "as": null,
+      "hs": 8,
+      "as": 3,
       "location": "Teen Ranch Ice Corral"
     },
     {
@@ -927,8 +927,8 @@
       "time": "2:30 PM",
       "home": "Shockers",
       "away": "Ice Buckets",
-      "hs": null,
-      "as": null,
+      "hs": 0,
+      "as": 1,
       "location": "Teen Ranch Ice Corral"
     },
     {
@@ -936,8 +936,8 @@
       "time": "3:30 PM",
       "home": "Kings",
       "away": "Bearcats",
-      "hs": null,
-      "as": null,
+      "hs": 1,
+      "as": 0,
       "location": "Teen Ranch Ice Corral"
     },
     {
@@ -945,8 +945,8 @@
       "time": "4:30 PM",
       "home": "Zambroskies",
       "away": "Jets",
-      "hs": null,
-      "as": null,
+      "hs": 5,
+      "as": 3,
       "location": "Teen Ranch Ice Corral"
     },
     {
@@ -954,8 +954,8 @@
       "time": "5:30 PM",
       "home": "Spartans",
       "away": "Chiefs",
-      "hs": null,
-      "as": null,
+      "hs": 3,
+      "as": 0,
       "location": "Teen Ranch Ice Corral"
     },
     {
@@ -963,8 +963,8 @@
       "time": "7:00 PM",
       "home": "Tin Cans",
       "away": "Drunken Ducks",
-      "hs": null,
-      "as": null,
+      "hs": 1,
+      "as": 5,
       "location": "Teen Ranch Ice Corral"
     },
     {
@@ -972,8 +972,8 @@
       "time": "8:00 PM",
       "home": "Island Lake Sharks",
       "away": "Dad Bods",
-      "hs": null,
-      "as": null,
+      "hs": 0,
+      "as": 10,
       "location": "Teen Ranch Ice Corral"
     },
     {
@@ -981,8 +981,8 @@
       "time": "9:00 PM",
       "home": "Greasy Kings",
       "away": "Superlube",
-      "hs": null,
-      "as": null,
+      "hs": 1,
+      "as": 9,
       "location": "Teen Ranch Ice Corral"
     },
     {
@@ -990,8 +990,8 @@
       "time": "10:00 PM",
       "home": "Danglin' Ducks",
       "away": "St. Pats",
-      "hs": null,
-      "as": null,
+      "hs": 2,
+      "as": 4,
       "location": "Teen Ranch Ice Corral"
     },
     {
@@ -2049,5 +2049,5 @@
     }
   ],
   "source": "https://www.hometeamsonline.com/teams/default.asp?d=ALL&format=List&p=schedule&s=hockey&u=TEENRANCHHOCKEYLEAGU",
-  "updated": "2026-12-09T17:22:14.609750+00:00"
+  "updated": "2026-12-15T00:02:49.900095+00:00"
 }
